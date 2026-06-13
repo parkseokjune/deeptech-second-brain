@@ -7,6 +7,24 @@
 
 > You read it, you own it, you remember it.
 
+## 스크린샷
+
+| 지식 그래프 (아이템–개념 네트워크) | 개념 클릭 → 자료 필터 |
+|---|---|
+| ![graph](docs/screenshots/06-graph.png) | ![graph filter](docs/screenshots/07-graph-filter.png) |
+
+| 하이브리드 검색 + 인용 답변 | 망각곡선(FSRS) 복습 |
+|---|---|
+| ![search](docs/screenshots/04-search.png) | ![review](docs/screenshots/05-review.png) |
+
+| 캡처 — 파일 드래그앤드롭 | 캡처 — URL(arXiv/PDF/아티클) |
+|---|---|
+| ![capture file](docs/screenshots/01-capture-file.png) | ![capture url](docs/screenshots/02-capture-url.png) |
+
+| 라이브러리 |
+|---|
+| ![library](docs/screenshots/03-library.png) |
+
 ## 핵심 설계 결정
 
 - **로컬 우선 / 의존성 최소**: 저장은 Node 내장 `node:sqlite` (네이티브 빌드 불필요).
